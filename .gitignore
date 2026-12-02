@@ -1,0 +1,11 @@
+# XAMPP và môi trường chạy
+xampp/
+.vscode/
+
+# Tệp hệ điều hành
+Thumbs.db
+.DS_Store
+
+# Tệp tạm
+*.log
+*.tmp
