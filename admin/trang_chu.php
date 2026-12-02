@@ -28,15 +28,30 @@ $mang_ten_chuc_nang = [
     "xuat_kho" => "Xuất kho"
 ];
 ?>
-<?php if ($chuc_nang !== "" && isset($mang_ten_chuc_nang[$chuc_nang])): ?>
+
+<?php if ($chuc_nang === "so_do_kho"): ?>
+
+    <?php require_once __DIR__ . "/so_do_kho_noi_dung.php"; ?>
+
+<?php elseif ($chuc_nang !== "" && isset($mang_ten_chuc_nang[$chuc_nang])): ?>
+
     <section class="the_noi_dung">
-        <h2><?php echo htmlspecialchars($mang_ten_chuc_nang[$chuc_nang], ENT_QUOTES, "UTF-8"); ?></h2>
+        <h2>
+            <?php echo htmlspecialchars(
+                $mang_ten_chuc_nang[$chuc_nang],
+                ENT_QUOTES,
+                "UTF-8"
+            ); ?>
+        </h2>
         <p>Chức năng đang được phát triển.</p>
     </section>
+
 <?php else: ?>
+
     <section class="the_noi_dung">
         <h2>Chào mừng đến trang quản trị kho</h2>
         <p>Chọn một mục trong thanh bên để xem nội dung tương ứng.</p>
     </section>
+
 <?php endif; ?>
 <?php require_once __DIR__ . "/../dung_chung/chan_trang.php"; ?>
