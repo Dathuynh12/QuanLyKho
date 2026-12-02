@@ -12,7 +12,7 @@ $ten_trang = isset($ten_trang) ? $ten_trang : "Trang chủ";
     <nav class="menu_chinh" aria-label="Menu chính">
         <?php if ($vai_tro_hien_thi === "admin"): ?>
             <a href="<?php echo $duong_dan_goc; ?>admin/trang_chu.php">Trang chủ</a>
-            <a href="<?php echo $duong_dan_goc; ?>admin/trang_chu.php?chuc_nang=quan_ly_san_pham">Quản lý sản phẩm</a>
+            <a href="<?php echo $duong_dan_goc; ?>admin/san_pham.php">Quản lý sản phẩm</a>
             <a href="<?php echo $duong_dan_goc; ?>admin/trang_chu.php?chuc_nang=so_do_kho">Sơ đồ kho</a>
             <a href="<?php echo $duong_dan_goc; ?>admin/trang_chu.php?chuc_nang=nhap_kho">Nhập kho</a>
             <a href="<?php echo $duong_dan_goc; ?>admin/trang_chu.php?chuc_nang=xuat_kho">Xuất kho</a>
